@@ -1,0 +1,6 @@
+{
+  "name": "Aincrad Chronicle",
+  "description": "Полноценный 10:30 аниме-фильм в жанре фэнтези MMORPG с русской озвучкой, субтитрами, RPG-интерфейсом и покадровым генератором промптов для AI-видео.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
